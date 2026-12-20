@@ -12,14 +12,28 @@ C:\ColdFusion2025\cfusion\wwwroot\training\index.cfm
 
 Then open `http://localhost:8500/training/index.cfm`.
 
-Setup steps, including the AI package and your own API key, are in [training/SETUP.md](training/SETUP.md).
+Setup steps, including the AI package and your own API key, are in [SETUP.md](SETUP.md).
 
 A self-paced, browser-based ColdFusion training site. It runs on your own machine. Each module has lessons, runnable code samples (tag and script versions), and a quiz. Your progress is saved in your browser.
 
-The AI track (modules 14 to 24) covers the ColdFusion 2025 AI features:
+The course covers modules 0 to 25:
 
 | Module | Topic |
 | --- | --- |
+| 0 | Welcome & Setup |
+| 1 | What's New: Version Comparison |
+| 2 | Migration & Compatibility |
+| 3 | Language Fundamentals |
+| 4 | Web & Application Structure |
+| 5 | Data Connectivity & Manipulation |
+| 6 | File & Document Operations |
+| 7 | Cloud Storage Integration |
+| 8 | Security Fundamentals |
+| 9 | Object-Oriented Programming |
+| 10 | ColdFusion ORM (Hibernate) |
+| 11 | Asynchronous Programming & Event Gateways |
+| 12 | Quality Assurance & Debugging |
+| 13 | Advanced Topics |
 | 14 | Introduction to AI in ColdFusion |
 | 15 | Chat Models and Prompting |
 | 16 | Agents and Conversational Memory |
@@ -31,6 +45,7 @@ The AI track (modules 14 to 24) covers the ColdFusion 2025 AI features:
 | 22 | Guardrails for AI Ethics and Safety |
 | 23 | Performance, Monitoring and AI Operations |
 | 24 | Enterprise AI Patterns in ColdFusion |
+| 25 | Projects & Labs |
 
 ## Quick start
 
