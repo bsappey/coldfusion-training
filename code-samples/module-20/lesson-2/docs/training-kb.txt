@@ -1,0 +1,3 @@
+﻿ColdFusion DocumentService loads, splits, and ingests documents into a vector store.
+Chunk size and overlap control how text is segmented for retrieval.
+Use the same embedding model for ingest and query.

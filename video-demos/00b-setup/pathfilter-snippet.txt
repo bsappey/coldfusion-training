@@ -1,0 +1,13 @@
+pathfilter.json - document access paths
+
+File: <your ColdFusion install>\cfusion\lib\pathfilter.json
+Native install used in these videos: C:\ColdFusion2025\cfusion\lib\pathfilter.json
+
+Add or extend this entry. Use forward slashes. End each folder with /** and a semicolon.
+Replace the folder with the location of the training site on your machine:
+
+  "documentaccesspaths": "C:/ColdFusion2025/cfusion/wwwroot/code-samples/**;",
+
+If other folders are already listed, keep them and add yours before the closing quote.
+
+Restart ColdFusion after you save the file. The change is not read until then.

@@ -1,0 +1,1 @@
+ColdFusion DocumentService loads a folder of documents, splits each document into chunks, and can ingest those chunks into a vector store. Chunk size and overlap decide how much text sits in each segment. Use the same embedding model when you store vectors and when you search them. A short policy stays easier to retrieve when each chunk covers one rule.

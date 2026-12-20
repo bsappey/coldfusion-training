@@ -1,0 +1,34 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Embedded Apache Derby files (created on first app start; see resources/database/README.md)
+resources/database/Derby/
+
+# Local AI provider keys (never commit)
+config/local-ai-secrets.cfm
+local-ai-secrets.cfm
+
+
+# Files that code samples generate when they run
+code-samples/**/*.csv
+code-samples/**/*.xlsx
+code-samples/**/*.pdf
+code-samples/**/*.png
+code-samples/**/*.ddx
+code-samples/**/uploads/

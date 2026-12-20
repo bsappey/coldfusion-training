@@ -1,0 +1,10 @@
+<!---
+  Auto-generated from modules-data.js (getModule14Data)
+  codeTitle: Logging options (CF 2025+)
+  Verify: Adobe ColdFusion User Guide (primary), CFDocs (secondary).
+--->
+
+<cfscript>
+chatConfig = { provider: "openAi", apiKey: application.apiKey, modelName: "gpt-4o-mini", logRequests: true, logResponses: true };
+chatModel = getChatModel(chatConfig);
+</cfscript>

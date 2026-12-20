@@ -1,0 +1,4 @@
+ColdFusion training knowledge base.
+
+Renewals open 30 days before the plan end date. Open Account, then Billing, then Renew.
+Upgrade from Account, then Plans. The new tier starts on the next cycle.
